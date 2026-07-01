@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="hero">
+
+    <!-- VIDEO BACKGROUND -->
+    <video autoplay muted loop class="bg-video">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <canvas id="fxCanvas"></canvas>
+
+    <div class="content">
+        <h1>
+            <span class="red"></span>
+        </h1>
+
+        <p class="subtitle">
+        
+        </p>
+
+        <button id="exploreBtn">Explore →</button>
+    </div>
+
+</section>
+
+<section id="sections">
+
+    <!-- CLICKABLE CARDS -->
+    <div class="card" onclick="openSection('about')">About Me</div>
+    <div class="card" onclick="openSection('work')">My Work</div>
+    <div class="card" onclick="openSection('reviews')">Reviews</div>
+
+    <!-- DETAIL SECTIONS -->
+    <div id="about" class="detail-section">
+        <h2>About Me</h2>
+        <p>PART TIME VIDEO EIDITOR! FULL TIME HUSTLER!</p>
+    </div>
+
+    <div id="work" class="detail-section">
+        <h2>My Work</h2>
+        <p>Projects and portfolio will be displayed here.</p>
+    </div>
+
+    <div id="reviews" class="detail-section">
+        <h2>Reviews</h2>
+        <p>User feedback and testimonials will appear here.</p>
+    </div>
+
+    <!-- COMMENTS -->
+    <div class="comment-box">
+        <h2>Leave a Comment</h2>
+        <input type="text" id="commentInput" placeholder="Write something...">
+        <button class="submit-btn" onclick="addComment()">Submit</button>
+        <ul id="commentList"></ul>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
